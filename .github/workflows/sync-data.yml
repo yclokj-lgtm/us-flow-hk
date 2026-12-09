@@ -1,0 +1,46 @@
+name: Auto-Sync Official US Data
+
+on:
+  schedule:
+    # UTC 22:30 Mon-Fri = 06:30 HKT Tue-Sat (after US close, before 07:30 HKT Morning Brief)
+    - cron: "30 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-official-data
+  cancel-in-progress: false
+
+jobs:
+  sync-official-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync $0 official US macro & SEC EDGAR snapshot
+        env:
+          # Both secrets are completely optional; workflow succeeds with zero secrets configured
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: node scripts/sync-free-data.mjs
+
+      - name: Commit and push snapshot if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/live-snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): auto-sync official US macro & SEC snapshot"
+            git push
+          else
+            echo "No snapshot changes detected; skipping commit."
+          fi

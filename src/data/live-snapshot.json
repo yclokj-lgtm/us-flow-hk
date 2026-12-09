@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 2,
+  "syncedAtUtc": "2026-12-08T11:21:55.417Z",
+  "syncedAtHkt": "2026-12-08 19:21 HKT",
+  "sources": {
+    "treasuryYieldCurve": {
+      "ok": true,
+      "obsDate": "2026-12-07"
+    },
+    "treasuryRealYield": {
+      "ok": true,
+      "obsDate": "2026-12-07"
+    },
+    "fiscalData": {
+      "ok": true,
+      "obsDate": "2026-12-04"
+    },
+    "nyFed": {
+      "ok": true,
+      "obsDate": "2026-12-04"
+    },
+    "fred": {
+      "ok": true,
+      "mode": "public-csv",
+      "seriesCount": 11
+    },
+    "sec": {
+      "ok": true,
+      "tickersSynced": 5,
+      "tickersTotal": 5
+    }
+  },
+  "macro": {
+    "treasury10Y": {
+      "value": 5.01,
+      "deltaBps": 0,
+      "obsDate": "2026-12-07",
+      "priorDate": "2026-12-04",
+      "source": "US Treasury Par Curve",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "treasury2Y": {
+      "value": 4.79,
+      "deltaBps": 0,
+      "obsDate": "2026-12-07",
+      "source": "US Treasury Par Curve",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "spread10Y2Y": {
+      "value": 0.22,
+      "deltaBps": 0,
+      "obsDate": "2026-12-07",
+      "source": "US Treasury (10Y−2Y)",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "treasury3M": 4.37,
+    "treasury30Y": 5.37,
+    "realYield10Y": {
+      "value": 2.89,
+      "deltaBps": -1,
+      "obsDate": "2026-12-07",
+      "source": "US Treasury TIPS Real Curve",
+      "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    "breakeven10Y": {
+      "value": 2.12,
+      "obsDate": "2026-12-07"
+    },
+    "effr": {
+      "obsDate": "2026-12-04",
+      "ratePct": 3.89,
+      "targetFromPct": 3.75,
+      "targetToPct": 4,
+      "volumeB": 97,
+      "source": "NY Fed Markets API",
+      "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
+    },
+    "sofr": {
+      "obsDate": "2026-12-04",
+      "ratePct": 3.91,
+      "volumeB": 3243
+    },
+    "fedTargetRange": {
+      "lowPct": 3.75,
+      "highPct": 4,
+      "obsDate": "2026-12-04",
+      "source": "NY Fed FOMC Target",
+      "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
+    },
+    "fedFundsMonthly": {
+      "value": 3.88,
+      "obsDate": "2026-11-01",
+      "delta": 0,
+      "sourceUrl": "https://fred.stlouisfed.org/series/FEDFUNDS"
+    },
+    "coreCpiYoY": {
+      "seriesId": "CPILFESL",
+      "sourceUrl": "https://fred.stlouisfed.org/series/CPILFESL",
+      "obsDate": "2026-10-01",
+      "indexValue": 339.9,
+      "momPct": 0.3,
+      "momObsDate": "2026-10-01",
+      "yoyObsDate": "2026-09-01",
+      "yoyBaseDate": "2025-09-01",
+      "yoyPct": 2.57,
+      "priorYoYPct": 2.45,
+      "yoyDeltaPct": 0.12,
+      "note": "最新指數 2026-10（按月 +0.3%）；因 2025-10 聯邦撥款中斷缺口，按年 YoY 採最新完整對比 2026-09"
+    },
+    "headlineCpiYoY": {
+      "seriesId": "CPIAUCSL",
+      "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "obsDate": "2026-10-01",
+      "indexValue": 337.476,
+      "momPct": 0.35,
+      "momObsDate": "2026-10-01",
+      "yoyObsDate": "2026-09-01",
+      "yoyBaseDate": "2025-09-01",
+      "yoyPct": 3.72,
+      "priorYoYPct": 3.35,
+      "yoyDeltaPct": 0.37,
+      "note": "最新指數 2026-10（按月 +0.35%）；因 2025-10 聯邦撥款中斷缺口，按年 YoY 採最新完整對比 2026-09"
+    },
+    "unemploymentRate": {
+      "value": 4,
+      "delta": -0.1,
+      "obsDate": "2026-11-01",
+      "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
+    },
+    "publicDebtT": {
+      "obsDate": "2026-12-04",
+      "totalDebtT": 40.81,
+      "deltaB": -1.6,
+      "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+    },
+    "tgaCashB": {
+      "obsDate": "2026-12-04",
+      "accountType": "Treasury General Account (TGA) Closing Balance",
+      "balanceB": 871.7,
+      "monthOpenB": 871.7,
+      "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
+    },
+    "fedBalanceSheetT": {
+      "valueT": 6.738,
+      "deltaB": 5.7,
+      "obsDate": "2026-12-02",
+      "sourceUrl": "https://fred.stlouisfed.org/series/WALCL"
+    },
+    "usdBroadIndex": {
+      "value": 124.59,
+      "delta": -0.03,
+      "obsDate": "2026-12-04",
+      "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
+    },
+    "avgTreasuryRates": [
+      {
+        "recordDate": "2026-11-30",
+        "security": "Treasury Bills",
+        "ratePct": 4.101
+      },
+      {
+        "recordDate": "2026-11-30",
+        "security": "Treasury Notes",
+        "ratePct": 3.451
+      },
+      {
+        "recordDate": "2026-11-30",
+        "security": "Treasury Bonds",
+        "ratePct": 3.495
+      },
+      {
+        "recordDate": "2026-11-30",
+        "security": "Treasury Inflation-Protected Securities (TIPS)",
+        "ratePct": 1.243
+      },
+      {
+        "recordDate": "2026-11-30",
+        "security": "Treasury Floating Rate Notes (FRN)",
+        "ratePct": 4.293
+      }
+    ]
+  },
+  "sec": {
+    "NVDA": {
+      "ticker": "NVDA",
+      "cik": "0001045810",
+      "entityName": "NVIDIA CORP",
+      "fiscalYearEnd": "0131",
+      "sic": "3674",
+      "latestFilings": [
+        {
+          "form": "10-Q",
+          "filingDate": "2026-08-26",
+          "reportDate": "2026-07-26",
+          "accessionNumber": "0001045810-26-000075",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+        },
+        {
+          "form": "10-K",
+          "filingDate": "2026-02-25",
+          "reportDate": "2026-01-25",
+          "accessionNumber": "0001045810-26-000021",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-23",
+          "reportDate": "2026-11-22",
+          "accessionNumber": "0001045810-26-000090",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-04",
+          "reportDate": "2026-12-02",
+          "accessionNumber": "0001197647-26-000015",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-23",
+          "reportDate": "2026-11-19",
+          "accessionNumber": "0001696841-26-000016",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-06",
+          "reportDate": "2026-11-04",
+          "accessionNumber": "0001197647-26-000013",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000013/xslF345X06/wk-form4_1793999520.xml"
+        }
+      ],
+      "quarterlyFacts": [
+        {
+          "period": "2025 Q4",
+          "endDate": "2025-10-26",
+          "form": "10-Q",
+          "revenueB": 57.01,
+          "revYoY": 62.5,
+          "grossMargin": 73.4,
+          "operatingMargin": 63.2,
+          "ocfB": 23.75,
+          "capexB": 1.64,
+          "fcfB": 22.12
+        },
+        {
+          "period": "2026 Q1",
+          "endDate": "2026-01-25",
+          "form": "10-K",
+          "revenueB": 68.13,
+          "revYoY": 73.2,
+          "grossMargin": 75,
+          "operatingMargin": 65,
+          "ocfB": 36.19,
+          "capexB": 1.28,
+          "fcfB": 34.9
+        },
+        {
+          "period": "2026 Q2",
+          "endDate": "2026-04-26",
+          "form": "10-Q",
+          "revenueB": 81.61,
+          "revYoY": 85.2,
+          "grossMargin": 74.9,
+          "operatingMargin": 65.6,
+          "ocfB": 50.34,
+          "capexB": 1.76,
+          "fcfB": 48.59
+        },
+        {
+          "period": "2026 Q3",
+          "endDate": "2026-07-26",
+          "form": "10-Q",
+          "revenueB": 96.22,
+          "revYoY": 105.9,
+          "grossMargin": 75,
+          "operatingMargin": 66.2,
+          "ocfB": 24.08,
+          "capexB": 2.68,
+          "fcfB": 21.4
+        }
+      ],
+      "ttmRevenueB": 302.97,
+      "ttmFcfB": 127.01,
+      "ttmFcfPerShare": 5.27,
+      "sharesOutstandingB": 24.1,
+      "revYoYCurrent": 105.9,
+      "revAccel3Q": true,
+      "sbcPctRev": 2.4,
+      "netIncomeLatestB": 59.69,
+      "cashB": 22.44,
+      "totalDebtB": 33.37,
+      "equityB": 228.98,
+      "recentForm4": [
+        {
+          "ticker": "NVDA",
+          "insider": "COXE TENCH",
+          "role": "董事 (Director)",
+          "transactionCode": "G",
+          "shares": 500000,
+          "price": null,
+          "valueUsd": 0,
+          "is10b51": true,
+          "filingDate": "2026-12-04",
+          "transactionDate": "2026-12-02",
+          "accessionNumber": "0001197647-26-000015",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml"
+        },
+        {
+          "ticker": "NVDA",
+          "insider": "Teter Timothy S.",
+          "role": "EVP, General Counsel and Sec",
+          "transactionCode": "S",
+          "shares": 30000,
+          "price": 151.43,
+          "valueUsd": 4542781,
+          "is10b51": true,
+          "filingDate": "2026-11-23",
+          "transactionDate": "2026-11-19",
+          "accessionNumber": "0001696841-26-000016",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml"
+        }
+      ]
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "cik": "0000789019",
+      "entityName": "MICROSOFT CORP",
+      "fiscalYearEnd": "0630",
+      "sic": "7372",
+      "latestFilings": [
+        {
+          "form": "10-Q",
+          "filingDate": "2026-10-28",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001193125-26-436133",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+        },
+        {
+          "form": "10-K",
+          "filingDate": "2026-07-29",
+          "reportDate": "2026-06-30",
+          "accessionNumber": "0001193125-26-323660",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-05",
+          "reportDate": "2026-11-04",
+          "accessionNumber": "0001193125-26-448357",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526448357/d177209d8k.htm"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-01",
+          "reportDate": "2026-11-30",
+          "accessionNumber": "0000789019-26-000240",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-01",
+          "reportDate": "2026-11-30",
+          "accessionNumber": "0000789019-26-000239",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-16",
+          "reportDate": "2026-11-16",
+          "accessionNumber": "0000789019-26-000236",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000236/xslF345X06/form4.xml"
+        }
+      ],
+      "quarterlyFacts": [
+        {
+          "period": "2025 Q4",
+          "endDate": "2025-12-31",
+          "form": "10-Q",
+          "revenueB": 81.27,
+          "revYoY": 16.7,
+          "grossMargin": 68,
+          "operatingMargin": 47.1,
+          "ocfB": 35.76,
+          "capexB": 29.88,
+          "fcfB": 5.88
+        },
+        {
+          "period": "2026 Q1",
+          "endDate": "2026-03-31",
+          "form": "10-Q",
+          "revenueB": 82.89,
+          "revYoY": 18.3,
+          "grossMargin": 67.6,
+          "operatingMargin": 46.3,
+          "ocfB": 46.68,
+          "capexB": 30.88,
+          "fcfB": 15.8
+        },
+        {
+          "period": "2026 Q2",
+          "endDate": "2026-06-30",
+          "form": "10-K",
+          "revenueB": 90.01,
+          "revYoY": 17.7,
+          "grossMargin": 67.2,
+          "operatingMargin": 45.1,
+          "ocfB": 55.44,
+          "capexB": 35.8,
+          "fcfB": 19.64
+        },
+        {
+          "period": "2026 Q3",
+          "endDate": "2026-09-30",
+          "form": "10-Q",
+          "revenueB": 92.28,
+          "revYoY": 18.8,
+          "grossMargin": 67.8,
+          "operatingMargin": 49.8,
+          "ocfB": 58,
+          "capexB": 39.37,
+          "fcfB": 18.63
+        }
+      ],
+      "ttmRevenueB": 346.45,
+      "ttmFcfB": 59.95,
+      "ttmFcfPerShare": 8.07,
+      "sharesOutstandingB": 7.426,
+      "revYoYCurrent": 18.8,
+      "revAccel3Q": false,
+      "sbcPctRev": 3.6,
+      "netIncomeLatestB": 36.63,
+      "cashB": 20.28,
+      "totalDebtB": 35.48,
+      "equityB": 470.51,
+      "recentForm4": [
+        {
+          "ticker": "MSFT",
+          "insider": "Jolla Alice L.",
+          "role": "Chief Accounting Officer",
+          "transactionCode": "F",
+          "shares": 442,
+          "price": 492.85,
+          "valueUsd": 218034,
+          "is10b51": false,
+          "filingDate": "2026-12-01",
+          "transactionDate": "2026-11-30",
+          "accessionNumber": "0000789019-26-000240",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml"
+        },
+        {
+          "ticker": "MSFT",
+          "insider": "Coleman Amy",
+          "role": "EVP, Chief Human Resources Off",
+          "transactionCode": "F",
+          "shares": 449,
+          "price": 492.85,
+          "valueUsd": 221416,
+          "is10b51": false,
+          "filingDate": "2026-12-01",
+          "transactionDate": "2026-11-30",
+          "accessionNumber": "0000789019-26-000239",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml"
+        }
+      ]
+    },
+    "VRT": {
+      "ticker": "VRT",
+      "cik": "0001674101",
+      "entityName": "Vertiv Holdings Co",
+      "fiscalYearEnd": "1231",
+      "sic": "3679",
+      "latestFilings": [
+        {
+          "form": "10-Q",
+          "filingDate": "2026-10-28",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0001628280-26-067893",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+        },
+        {
+          "form": "10-K",
+          "filingDate": "2026-02-13",
+          "reportDate": "2025-12-31",
+          "accessionNumber": "0001674101-26-000008",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-13",
+          "reportDate": "2026-11-13",
+          "accessionNumber": "0001628280-26-073564",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026073564/vrt-20261113.htm"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-03",
+          "reportDate": "2026-12-01",
+          "accessionNumber": "0001628280-26-077115",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026077115/xslF345X06/wk-form4_1796332664.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-17",
+          "reportDate": "2026-11-15",
+          "accessionNumber": "0001628280-26-074512",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026074512/xslF345X06/wk-form4_1794950986.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-10-06",
+          "reportDate": "2026-10-05",
+          "accessionNumber": "0001628280-26-065239",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026065239/xslF345X06/wk-form4_1791317920.xml"
+        }
+      ],
+      "quarterlyFacts": [
+        {
+          "period": "2025 Q4",
+          "endDate": "2025-12-31",
+          "form": "10-K",
+          "revenueB": 2.88,
+          "revYoY": 22.7,
+          "grossMargin": 38.9,
+          "operatingMargin": 20.1,
+          "ocfB": 1,
+          "capexB": 0.09,
+          "fcfB": 0.91
+        },
+        {
+          "period": "2026 Q1",
+          "endDate": "2026-03-31",
+          "form": "10-Q",
+          "revenueB": 2.65,
+          "revYoY": 30.1,
+          "grossMargin": 37.7,
+          "operatingMargin": 16.6,
+          "ocfB": 0.77,
+          "capexB": 0.11,
+          "fcfB": 0.65
+        },
+        {
+          "period": "2026 Q2",
+          "endDate": "2026-06-30",
+          "form": "10-Q",
+          "revenueB": 3.27,
+          "revYoY": 24.1,
+          "grossMargin": 37.7,
+          "operatingMargin": 19.5,
+          "ocfB": 1.1,
+          "capexB": 0.17,
+          "fcfB": 0.93
+        },
+        {
+          "period": "2026 Q3",
+          "endDate": "2026-09-30",
+          "form": "10-Q",
+          "revenueB": 4.31,
+          "revYoY": 61.2,
+          "grossMargin": 38.1,
+          "operatingMargin": 22.8,
+          "ocfB": 0.79,
+          "capexB": 0.14,
+          "fcfB": 0.65
+        }
+      ],
+      "ttmRevenueB": 13.11,
+      "ttmFcfB": 3.14,
+      "ttmFcfPerShare": 8.16,
+      "sharesOutstandingB": 0.385,
+      "revYoYCurrent": 61.2,
+      "revAccel3Q": false,
+      "sbcPctRev": 0.4,
+      "netIncomeLatestB": 0.76,
+      "cashB": 3.51,
+      "totalDebtB": 2.93,
+      "equityB": 5.5,
+      "recentForm4": [
+        {
+          "ticker": "VRT",
+          "insider": "MONSER EDWARD L",
+          "role": "董事 (Director)",
+          "transactionCode": "S",
+          "shares": 15287,
+          "price": 200,
+          "valueUsd": 3057400,
+          "is10b51": true,
+          "filingDate": "2026-12-03",
+          "transactionDate": "2026-12-01",
+          "accessionNumber": "0001628280-26-077115",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026077115/xslF345X06/wk-form4_1796332664.xml"
+        },
+        {
+          "ticker": "VRT",
+          "insider": "Chamberlin Craig",
+          "role": "Chief Financial Officer",
+          "transactionCode": "F",
+          "shares": 1234,
+          "price": 202.07,
+          "valueUsd": 249354,
+          "is10b51": false,
+          "filingDate": "2026-11-17",
+          "transactionDate": "2026-11-15",
+          "accessionNumber": "0001628280-26-074512",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026074512/xslF345X06/wk-form4_1794950986.xml"
+        }
+      ]
+    },
+    "UNH": {
+      "ticker": "UNH",
+      "cik": "0000731766",
+      "entityName": "UNITEDHEALTH GROUP INC",
+      "fiscalYearEnd": "1231",
+      "sic": "6324",
+      "latestFilings": [
+        {
+          "form": "10-Q",
+          "filingDate": "2026-11-03",
+          "reportDate": "2026-09-30",
+          "accessionNumber": "0000731766-26-000266",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm"
+        },
+        {
+          "form": "10-K",
+          "filingDate": "2026-03-02",
+          "reportDate": "2025-12-31",
+          "accessionNumber": "0000731766-26-000062",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-11-09",
+          "reportDate": "2026-11-03",
+          "accessionNumber": "0000731766-26-000274",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000274/unh-20261103.htm"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-23",
+          "reportDate": "2026-11-19",
+          "accessionNumber": "0000731766-26-000284",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-11-13",
+          "reportDate": "2026-11-11",
+          "accessionNumber": "0000731766-26-000280",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-10-05",
+          "reportDate": "2026-10-01",
+          "accessionNumber": "0000731766-26-000253",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000253/xslF345X06/wk-form4_1791231974.xml"
+        }
+      ],
+      "quarterlyFacts": [
+        {
+          "period": "2025 Q4",
+          "endDate": "2025-12-31",
+          "form": "10-K",
+          "revenueB": 113.22,
+          "revYoY": 12.3,
+          "grossMargin": null,
+          "operatingMargin": 0.3,
+          "ocfB": 1.11,
+          "capexB": 0.95,
+          "fcfB": 0.16
+        },
+        {
+          "period": "2026 Q1",
+          "endDate": "2026-03-31",
+          "form": "10-Q",
+          "revenueB": 111.72,
+          "revYoY": 2,
+          "grossMargin": null,
+          "operatingMargin": 8,
+          "ocfB": 8.91,
+          "capexB": 0.76,
+          "fcfB": 8.15
+        },
+        {
+          "period": "2026 Q2",
+          "endDate": "2026-06-30",
+          "form": "10-Q",
+          "revenueB": 112.03,
+          "revYoY": 0.4,
+          "grossMargin": null,
+          "operatingMargin": 7.1,
+          "ocfB": 11.05,
+          "capexB": 0.8,
+          "fcfB": 10.25
+        },
+        {
+          "period": "2026 Q3",
+          "endDate": "2026-09-30",
+          "form": "10-Q",
+          "revenueB": 112.69,
+          "revYoY": -0.4,
+          "grossMargin": null,
+          "operatingMargin": 5.8,
+          "ocfB": 5.12,
+          "capexB": 0.86,
+          "fcfB": 4.26
+        }
+      ],
+      "ttmRevenueB": 449.66,
+      "ttmFcfB": 22.82,
+      "ttmFcfPerShare": 25.47,
+      "sharesOutstandingB": 0.896,
+      "revYoYCurrent": -0.4,
+      "revAccel3Q": false,
+      "sbcPctRev": 0.2,
+      "netIncomeLatestB": 4.11,
+      "cashB": 25.85,
+      "totalDebtB": 74.33,
+      "equityB": 104.13,
+      "recentForm4": [
+        {
+          "ticker": "UNH",
+          "insider": "HEMSLEY STEPHEN J",
+          "role": "CEO, UHG",
+          "transactionCode": "G",
+          "shares": 5500,
+          "price": null,
+          "valueUsd": 0,
+          "is10b51": false,
+          "filingDate": "2026-11-23",
+          "transactionDate": "2026-11-19",
+          "accessionNumber": "0000731766-26-000284",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml"
+        },
+        {
+          "ticker": "UNH",
+          "insider": "Noel Timothy John",
+          "role": "Chief Executive Officer, UHC",
+          "transactionCode": "F",
+          "shares": 587,
+          "price": 402.94,
+          "valueUsd": 236339,
+          "is10b51": false,
+          "filingDate": "2026-11-13",
+          "transactionDate": "2026-11-11",
+          "accessionNumber": "0000731766-26-000280",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml"
+        }
+      ]
+    },
+    "AVGO": {
+      "ticker": "AVGO",
+      "cik": "0001730168",
+      "entityName": "Broadcom Inc.",
+      "fiscalYearEnd": "1101",
+      "sic": "3674",
+      "latestFilings": [
+        {
+          "form": "10-Q",
+          "filingDate": "2026-09-10",
+          "reportDate": "2026-08-02",
+          "accessionNumber": "0001730168-26-000080",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+        },
+        {
+          "form": "10-K",
+          "filingDate": "2025-12-18",
+          "reportDate": "2025-11-02",
+          "accessionNumber": "0001730168-25-000121",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+        },
+        {
+          "form": "8-K",
+          "filingDate": "2026-10-27",
+          "reportDate": "2026-10-26",
+          "accessionNumber": "0001193125-26-434271",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-09-25",
+          "reportDate": "2026-09-23",
+          "accessionNumber": "0001104659-26-110983",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926110983/xslF345X06/tm2626134-1_4seq1.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-09-17",
+          "reportDate": "2026-09-15",
+          "accessionNumber": "0001730168-26-000084",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000084/xslF345X06/wk-form4_1789683021.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-09-17",
+          "reportDate": "2026-09-15",
+          "accessionNumber": "0001730168-26-000082",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000082/xslF345X06/wk-form4_1789682754.xml"
+        }
+      ],
+      "quarterlyFacts": [
+        {
+          "period": "2025 Q4",
+          "endDate": "2025-11-02",
+          "form": "10-K",
+          "revenueB": 18.02,
+          "revYoY": 28.2,
+          "grossMargin": 68,
+          "operatingMargin": 41.7,
+          "ocfB": 7.7,
+          "capexB": 0.24,
+          "fcfB": 7.47
+        },
+        {
+          "period": "2026 Q1",
+          "endDate": "2026-02-01",
+          "form": "10-Q",
+          "revenueB": 19.31,
+          "revYoY": 29.5,
+          "grossMargin": 68.1,
+          "operatingMargin": 44.3,
+          "ocfB": 8.26,
+          "capexB": 0.25,
+          "fcfB": 8.01
+        },
+        {
+          "period": "2026 Q2",
+          "endDate": "2026-05-03",
+          "form": "10-Q",
+          "revenueB": 22.19,
+          "revYoY": 47.9,
+          "grossMargin": 69.5,
+          "operatingMargin": 48.6,
+          "ocfB": 10.49,
+          "capexB": 0.23,
+          "fcfB": 10.26
+        },
+        {
+          "period": "2026 Q3",
+          "endDate": "2026-08-02",
+          "form": "10-Q",
+          "revenueB": 29.59,
+          "revYoY": 85.5,
+          "grossMargin": 69.1,
+          "operatingMargin": 53.9,
+          "ocfB": 14.2,
+          "capexB": 0.53,
+          "fcfB": 13.67
+        }
+      ],
+      "ttmRevenueB": 89.11,
+      "ttmFcfB": 39.41,
+      "ttmFcfPerShare": 8.26,
+      "sharesOutstandingB": 4.774,
+      "revYoYCurrent": 85.5,
+      "revAccel3Q": true,
+      "sbcPctRev": 9.5,
+      "netIncomeLatestB": 13.09,
+      "cashB": 23.98,
+      "totalDebtB": 59.42,
+      "equityB": 99.69,
+      "recentForm4": [
+        {
+          "ticker": "AVGO",
+          "insider": "SAMUELI HENRY",
+          "role": "董事 (Director)",
+          "transactionCode": "S",
+          "shares": 702190,
+          "price": 356.04,
+          "valueUsd": 250006184,
+          "is10b51": true,
+          "filingDate": "2026-09-25",
+          "transactionDate": "2026-09-23",
+          "accessionNumber": "0001104659-26-110983",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926110983/xslF345X06/tm2626134-1_4seq1.xml"
+        },
+        {
+          "ticker": "AVGO",
+          "insider": "O'Toole Amie Thuener",
+          "role": "Chief Financial Officer",
+          "transactionCode": "F",
+          "shares": 1554,
+          "price": 339.27,
+          "valueUsd": 527226,
+          "is10b51": false,
+          "filingDate": "2026-09-17",
+          "transactionDate": "2026-09-15",
+          "accessionNumber": "0001730168-26-000084",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000084/xslF345X06/wk-form4_1789683021.xml"
+        }
+      ]
+    }
+  }
+}
