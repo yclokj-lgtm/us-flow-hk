@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "syncedAtUtc": "2026-12-09T23:32:55.957Z",
-  "syncedAtHkt": "2026-12-10 07:32 HKT",
+  "syncedAtUtc": "2026-12-10T23:44:02.421Z",
+  "syncedAtHkt": "2026-12-11 07:44 HKT",
   "sources": {
     "treasuryYieldCurve": {
       "ok": true,
-      "obsDate": "2026-12-09"
+      "obsDate": "2026-12-10"
     },
     "treasuryRealYield": {
       "ok": true,
-      "obsDate": "2026-12-09"
+      "obsDate": "2026-12-10"
     },
     "fiscalData": {
       "ok": true,
-      "obsDate": "2026-12-08"
+      "obsDate": "2026-12-09"
     },
     "nyFed": {
       "ok": true,
-      "obsDate": "2026-12-08"
+      "obsDate": "2026-12-09"
     },
     "fred": {
       "ok": true,
@@ -32,58 +32,58 @@
   },
   "macro": {
     "treasury10Y": {
-      "value": 4.92,
-      "deltaBps": -9,
-      "obsDate": "2026-12-09",
-      "priorDate": "2026-12-08",
+      "value": 4.93,
+      "deltaBps": 1,
+      "obsDate": "2026-12-10",
+      "priorDate": "2026-12-09",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury2Y": {
       "value": 4.78,
-      "deltaBps": -5,
-      "obsDate": "2026-12-09",
+      "deltaBps": 0,
+      "obsDate": "2026-12-10",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "spread10Y2Y": {
-      "value": 0.14,
-      "deltaBps": -4,
-      "obsDate": "2026-12-09",
+      "value": 0.15,
+      "deltaBps": 1,
+      "obsDate": "2026-12-10",
       "source": "US Treasury (10Y−2Y)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "treasury3M": 4.38,
-    "treasury30Y": 5.31,
+    "treasury3M": 4.36,
+    "treasury30Y": 5.3,
     "realYield10Y": {
-      "value": 2.81,
-      "deltaBps": -7,
-      "obsDate": "2026-12-09",
+      "value": 2.8,
+      "deltaBps": -1,
+      "obsDate": "2026-12-10",
       "source": "US Treasury TIPS Real Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "breakeven10Y": {
-      "value": 2.11,
-      "obsDate": "2026-12-09"
+      "value": 2.13,
+      "obsDate": "2026-12-10"
     },
     "effr": {
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "ratePct": 3.89,
       "targetFromPct": 3.75,
       "targetToPct": 4,
-      "volumeB": 93,
+      "volumeB": 100,
       "source": "NY Fed Markets API",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "sofr": {
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "ratePct": 3.91,
-      "volumeB": 3221
+      "volumeB": 3255
     },
     "fedTargetRange": {
       "lowPct": 3.75,
       "highPct": 4,
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "source": "NY Fed FOMC Target",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
@@ -96,30 +96,30 @@
     "coreCpiYoY": {
       "seriesId": "CPILFESL",
       "sourceUrl": "https://fred.stlouisfed.org/series/CPILFESL",
-      "obsDate": "2026-10-01",
-      "indexValue": 339.9,
-      "momPct": 0.3,
-      "momObsDate": "2026-10-01",
-      "yoyObsDate": "2026-09-01",
-      "yoyBaseDate": "2025-09-01",
-      "yoyPct": 2.57,
-      "priorYoYPct": 2.45,
-      "yoyDeltaPct": 0.12,
-      "note": "最新指數 2026-10（按月 +0.3%）；因 2025-10 聯邦撥款中斷缺口，按年 YoY 採最新完整對比 2026-09"
+      "obsDate": "2026-11-01",
+      "indexValue": 340.732,
+      "momPct": 0.24,
+      "momObsDate": "2026-11-01",
+      "yoyObsDate": "2026-11-01",
+      "yoyBaseDate": "2025-11-01",
+      "yoyPct": 2.93,
+      "priorYoYPct": 2.57,
+      "yoyDeltaPct": 0.36,
+      "note": "最新按年 YoY（2026-11）"
     },
     "headlineCpiYoY": {
       "seriesId": "CPIAUCSL",
       "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "obsDate": "2026-10-01",
-      "indexValue": 337.476,
-      "momPct": 0.35,
-      "momObsDate": "2026-10-01",
-      "yoyObsDate": "2026-09-01",
-      "yoyBaseDate": "2025-09-01",
-      "yoyPct": 3.72,
-      "priorYoYPct": 3.35,
-      "yoyDeltaPct": 0.37,
-      "note": "最新指數 2026-10（按月 +0.35%）；因 2025-10 聯邦撥款中斷缺口，按年 YoY 採最新完整對比 2026-09"
+      "obsDate": "2026-11-01",
+      "indexValue": 337.196,
+      "momPct": -0.08,
+      "momObsDate": "2026-11-01",
+      "yoyObsDate": "2026-11-01",
+      "yoyBaseDate": "2025-11-01",
+      "yoyPct": 3.73,
+      "priorYoYPct": 3.72,
+      "yoyDeltaPct": 0.01,
+      "note": "最新按年 YoY（2026-11）"
     },
     "unemploymentRate": {
       "value": 4,
@@ -128,22 +128,22 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "publicDebtT": {
-      "obsDate": "2026-12-08",
-      "totalDebtT": 40.83,
-      "deltaB": -0.3,
+      "obsDate": "2026-12-09",
+      "totalDebtT": 40.79,
+      "deltaB": -37.5,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
     },
     "tgaCashB": {
-      "obsDate": "2026-12-08",
+      "obsDate": "2026-12-09",
       "accountType": "Treasury General Account (TGA) Closing Balance",
-      "balanceB": 860.6,
-      "monthOpenB": 860.6,
+      "balanceB": 823,
+      "monthOpenB": 823,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
     },
     "fedBalanceSheetT": {
-      "valueT": 6.738,
-      "deltaB": 5.7,
-      "obsDate": "2026-12-02",
+      "valueT": 6.743,
+      "deltaB": 5.3,
+      "obsDate": "2026-12-09",
       "sourceUrl": "https://fred.stlouisfed.org/series/WALCL"
     },
     "usdBroadIndex": {
@@ -211,24 +211,24 @@
         },
         {
           "form": "4",
-          "filingDate": "2026-12-09",
-          "reportDate": "2026-12-07",
-          "accessionNumber": "0001818224-26-000008",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml"
+          "filingDate": "2026-12-10",
+          "reportDate": "2026-12-08",
+          "accessionNumber": "0001243821-26-000009",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml"
         },
         {
           "form": "4",
-          "filingDate": "2026-12-04",
-          "reportDate": "2026-12-02",
-          "accessionNumber": "0001197647-26-000015",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml"
+          "filingDate": "2026-12-10",
+          "reportDate": "2026-12-08",
+          "accessionNumber": "0001696841-26-000018",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml"
         },
         {
           "form": "4",
-          "filingDate": "2026-11-23",
-          "reportDate": "2026-11-19",
-          "accessionNumber": "0001696841-26-000016",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml"
+          "filingDate": "2026-12-10",
+          "reportDate": "2026-12-08",
+          "accessionNumber": "0001283854-26-000012",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml"
         }
       ],
       "quarterlyFacts": [
@@ -295,31 +295,31 @@
       "recentForm4": [
         {
           "ticker": "NVDA",
-          "insider": "Dabiri John",
-          "role": "董事 (Director)",
-          "transactionCode": "S",
-          "shares": 439,
-          "price": 129.72,
-          "valueUsd": 56947,
-          "is10b51": true,
-          "filingDate": "2026-12-09",
-          "transactionDate": "2026-12-07",
-          "accessionNumber": "0001818224-26-000008",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml"
+          "insider": "GAWEL SCOTT",
+          "role": "Principal Accounting Officer",
+          "transactionCode": "A",
+          "shares": 74374,
+          "price": null,
+          "valueUsd": 0,
+          "is10b51": false,
+          "filingDate": "2026-12-10",
+          "transactionDate": "2026-12-08",
+          "accessionNumber": "0001243821-26-000009",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml"
         },
         {
           "ticker": "NVDA",
-          "insider": "COXE TENCH",
-          "role": "董事 (Director)",
-          "transactionCode": "G",
-          "shares": 500000,
+          "insider": "Teter Timothy S.",
+          "role": "EVP, General Counsel and Sec",
+          "transactionCode": "A",
+          "shares": 89977,
           "price": null,
           "valueUsd": 0,
-          "is10b51": true,
-          "filingDate": "2026-12-04",
-          "transactionDate": "2026-12-02",
-          "accessionNumber": "0001197647-26-000015",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml"
+          "is10b51": false,
+          "filingDate": "2026-12-10",
+          "transactionDate": "2026-12-08",
+          "accessionNumber": "0001696841-26-000018",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml"
         }
       ]
     },
