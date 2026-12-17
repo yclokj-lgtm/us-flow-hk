@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "syncedAtUtc": "2026-12-16T22:56:00.998Z",
-  "syncedAtHkt": "2026-12-17 06:56 HKT",
+  "syncedAtUtc": "2026-12-17T22:55:01.391Z",
+  "syncedAtHkt": "2026-12-18 06:55 HKT",
   "sources": {
     "treasuryYieldCurve": {
       "ok": true,
-      "obsDate": "2026-12-16"
+      "obsDate": "2026-12-17"
     },
     "treasuryRealYield": {
       "ok": true,
-      "obsDate": "2026-12-16"
+      "obsDate": "2026-12-17"
     },
     "fiscalData": {
       "ok": true,
-      "obsDate": "2026-12-15"
+      "obsDate": "2026-12-16"
     },
     "nyFed": {
       "ok": true,
-      "obsDate": "2026-12-15"
+      "obsDate": "2026-12-16"
     },
     "fred": {
       "ok": true,
@@ -32,58 +32,58 @@
   },
   "macro": {
     "treasury10Y": {
-      "value": 4.9,
-      "deltaBps": 6,
-      "obsDate": "2026-12-16",
-      "priorDate": "2026-12-15",
+      "value": 4.99,
+      "deltaBps": 9,
+      "obsDate": "2026-12-17",
+      "priorDate": "2026-12-16",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury2Y": {
-      "value": 4.71,
-      "deltaBps": 4,
-      "obsDate": "2026-12-16",
+      "value": 4.81,
+      "deltaBps": 10,
+      "obsDate": "2026-12-17",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "spread10Y2Y": {
-      "value": 0.19,
-      "deltaBps": 2,
-      "obsDate": "2026-12-16",
+      "value": 0.18,
+      "deltaBps": -1,
+      "obsDate": "2026-12-17",
       "source": "US Treasury (10Y−2Y)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "treasury3M": 4.39,
-    "treasury30Y": 5.3,
+    "treasury3M": 4.4,
+    "treasury30Y": 5.38,
     "realYield10Y": {
-      "value": 2.81,
-      "deltaBps": 4,
-      "obsDate": "2026-12-16",
+      "value": 2.86,
+      "deltaBps": 5,
+      "obsDate": "2026-12-17",
       "source": "US Treasury TIPS Real Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "breakeven10Y": {
-      "value": 2.09,
-      "obsDate": "2026-12-16"
+      "value": 2.13,
+      "obsDate": "2026-12-17"
     },
     "effr": {
-      "obsDate": "2026-12-15",
+      "obsDate": "2026-12-16",
       "ratePct": 4.14,
       "targetFromPct": 4,
       "targetToPct": 4.25,
-      "volumeB": 87,
+      "volumeB": 82,
       "source": "NY Fed Markets API",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "sofr": {
-      "obsDate": "2026-12-15",
-      "ratePct": 4.2,
-      "volumeB": 3336
+      "obsDate": "2026-12-16",
+      "ratePct": 4.18,
+      "volumeB": 3297
     },
     "fedTargetRange": {
       "lowPct": 4,
       "highPct": 4.25,
-      "obsDate": "2026-12-15",
+      "obsDate": "2026-12-16",
       "source": "NY Fed FOMC Target",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
@@ -128,22 +128,22 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "publicDebtT": {
-      "obsDate": "2026-12-15",
-      "totalDebtT": 40.89,
-      "deltaB": 75.6,
+      "obsDate": "2026-12-16",
+      "totalDebtT": 40.86,
+      "deltaB": -25.1,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
     },
     "tgaCashB": {
-      "obsDate": "2026-12-15",
+      "obsDate": "2026-12-16",
       "accountType": "Treasury General Account (TGA) Closing Balance",
-      "balanceB": 935.7,
-      "monthOpenB": 935.7,
+      "balanceB": 924.4,
+      "monthOpenB": 924.4,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
     },
     "fedBalanceSheetT": {
-      "valueT": 6.743,
-      "deltaB": 5.3,
-      "obsDate": "2026-12-09",
+      "valueT": 6.75,
+      "deltaB": 6.6,
+      "obsDate": "2026-12-16",
       "sourceUrl": "https://fred.stlouisfed.org/series/WALCL"
     },
     "usdBroadIndex": {
@@ -637,24 +637,24 @@
         },
         {
           "form": "4",
-          "filingDate": "2026-11-23",
-          "reportDate": "2026-11-19",
-          "accessionNumber": "0000731766-26-000284",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml"
+          "filingDate": "2026-12-17",
+          "reportDate": "2026-12-15",
+          "accessionNumber": "0000731766-26-000302",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/xslF345X06/wk-form4_1797543726.xml"
         },
         {
           "form": "4",
-          "filingDate": "2026-11-13",
-          "reportDate": "2026-11-11",
-          "accessionNumber": "0000731766-26-000280",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml"
+          "filingDate": "2026-12-17",
+          "reportDate": "2026-12-15",
+          "accessionNumber": "0000731766-26-000301",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000301/xslF345X06/wk-form4_1797543721.xml"
         },
         {
           "form": "4",
-          "filingDate": "2026-10-05",
-          "reportDate": "2026-10-01",
-          "accessionNumber": "0000731766-26-000253",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000253/xslF345X06/wk-form4_1791231974.xml"
+          "filingDate": "2026-12-17",
+          "reportDate": "2026-12-15",
+          "accessionNumber": "0000731766-26-000300",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000300/xslF345X06/wk-form4_1797543716.xml"
         }
       ],
       "quarterlyFacts": [
@@ -721,31 +721,31 @@
       "recentForm4": [
         {
           "ticker": "UNH",
-          "insider": "HEMSLEY STEPHEN J",
-          "role": "CEO, UHG",
-          "transactionCode": "G",
-          "shares": 5500,
+          "insider": "Gottlieb Scott",
+          "role": "董事 (Director)",
+          "transactionCode": "A",
+          "shares": 7,
           "price": null,
           "valueUsd": 0,
           "is10b51": false,
-          "filingDate": "2026-11-23",
-          "transactionDate": "2026-11-19",
-          "accessionNumber": "0000731766-26-000284",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000284/xslF345X06/wk-form4_1795472593.xml"
+          "filingDate": "2026-12-17",
+          "transactionDate": "2026-12-15",
+          "accessionNumber": "0000731766-26-000302",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/xslF345X06/wk-form4_1797543726.xml"
         },
         {
           "ticker": "UNH",
-          "insider": "Noel Timothy John",
-          "role": "Chief Executive Officer, UHC",
-          "transactionCode": "F",
-          "shares": 587,
-          "price": 402.94,
-          "valueUsd": 236339,
+          "insider": "MONTGOMERY RICE VALERIE MD",
+          "role": "董事 (Director)",
+          "transactionCode": "A",
+          "shares": 54,
+          "price": null,
+          "valueUsd": 0,
           "is10b51": false,
-          "filingDate": "2026-11-13",
-          "transactionDate": "2026-11-11",
-          "accessionNumber": "0000731766-26-000280",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000280/xslF345X06/wk-form4_1794605273.xml"
+          "filingDate": "2026-12-17",
+          "transactionDate": "2026-12-15",
+          "accessionNumber": "0000731766-26-000301",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000301/xslF345X06/wk-form4_1797543721.xml"
         }
       ]
     },
