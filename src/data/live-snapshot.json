@@ -1,28 +1,28 @@
 {
   "schemaVersion": 2,
-  "syncedAtUtc": "2026-12-18T22:57:02.299Z",
-  "syncedAtHkt": "2026-12-19 06:57 HKT",
+  "syncedAtUtc": "2026-12-21T22:59:13.100Z",
+  "syncedAtHkt": "2026-12-22 06:59 HKT",
   "sources": {
     "treasuryYieldCurve": {
       "ok": true,
-      "obsDate": "2026-12-18"
+      "obsDate": "2026-12-21"
     },
     "treasuryRealYield": {
       "ok": true,
-      "obsDate": "2026-12-18"
+      "obsDate": "2026-12-21"
     },
     "fiscalData": {
       "ok": true,
-      "obsDate": "2026-12-17"
+      "obsDate": "2026-12-18"
     },
     "nyFed": {
       "ok": true,
-      "obsDate": "2026-12-17"
+      "obsDate": "2026-12-18"
     },
     "fred": {
       "ok": true,
       "mode": "public-csv",
-      "seriesCount": 8
+      "seriesCount": 11
     },
     "sec": {
       "ok": true,
@@ -32,58 +32,58 @@
   },
   "macro": {
     "treasury10Y": {
-      "value": 4.98,
-      "deltaBps": -1,
-      "obsDate": "2026-12-18",
-      "priorDate": "2026-12-17",
+      "value": 5.02,
+      "deltaBps": 4,
+      "obsDate": "2026-12-21",
+      "priorDate": "2026-12-18",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury2Y": {
-      "value": 4.81,
-      "deltaBps": 0,
-      "obsDate": "2026-12-18",
+      "value": 4.86,
+      "deltaBps": 5,
+      "obsDate": "2026-12-21",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "spread10Y2Y": {
-      "value": 0.17,
+      "value": 0.16,
       "deltaBps": -1,
-      "obsDate": "2026-12-18",
+      "obsDate": "2026-12-21",
       "source": "US Treasury (10Y−2Y)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "treasury3M": 4.42,
-    "treasury30Y": 5.37,
+    "treasury3M": 4.45,
+    "treasury30Y": 5.41,
     "realYield10Y": {
-      "value": 2.84,
-      "deltaBps": -2,
-      "obsDate": "2026-12-18",
+      "value": 2.87,
+      "deltaBps": 3,
+      "obsDate": "2026-12-21",
       "source": "US Treasury TIPS Real Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "breakeven10Y": {
-      "value": 2.14,
-      "obsDate": "2026-12-18"
+      "value": 2.15,
+      "obsDate": "2026-12-21"
     },
     "effr": {
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "ratePct": 4.14,
       "targetFromPct": 4,
       "targetToPct": 4.25,
-      "volumeB": 88,
+      "volumeB": 86,
       "source": "NY Fed Markets API",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "sofr": {
-      "obsDate": "2026-12-17",
-      "ratePct": 4.17,
-      "volumeB": 3257
+      "obsDate": "2026-12-18",
+      "ratePct": 4.18,
+      "volumeB": 3266
     },
     "fedTargetRange": {
       "lowPct": 4,
       "highPct": 4.25,
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "source": "NY Fed FOMC Target",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
@@ -128,16 +128,16 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "publicDebtT": {
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "totalDebtT": 40.86,
-      "deltaB": -4.3,
+      "deltaB": -0.7,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
     },
     "tgaCashB": {
-      "obsDate": "2026-12-17",
+      "obsDate": "2026-12-18",
       "accountType": "Treasury General Account (TGA) Closing Balance",
-      "balanceB": 902.9,
-      "monthOpenB": 902.9,
+      "balanceB": 901.7,
+      "monthOpenB": 901.7,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
     },
     "fedBalanceSheetT": {
@@ -147,9 +147,9 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/WALCL"
     },
     "usdBroadIndex": {
-      "value": 125.16,
-      "delta": -0.04,
-      "obsDate": "2026-12-11",
+      "value": 125.88,
+      "delta": 0.1,
+      "obsDate": "2026-12-18",
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     "avgTreasuryRates": [
