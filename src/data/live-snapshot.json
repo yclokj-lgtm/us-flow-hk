@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "syncedAtUtc": "2026-12-21T22:59:13.100Z",
-  "syncedAtHkt": "2026-12-22 06:59 HKT",
+  "syncedAtUtc": "2026-12-22T22:56:53.296Z",
+  "syncedAtHkt": "2026-12-23 06:56 HKT",
   "sources": {
     "treasuryYieldCurve": {
       "ok": true,
-      "obsDate": "2026-12-21"
+      "obsDate": "2026-12-22"
     },
     "treasuryRealYield": {
       "ok": true,
-      "obsDate": "2026-12-21"
+      "obsDate": "2026-12-22"
     },
     "fiscalData": {
       "ok": true,
-      "obsDate": "2026-12-18"
+      "obsDate": "2026-12-21"
     },
     "nyFed": {
       "ok": true,
-      "obsDate": "2026-12-18"
+      "obsDate": "2026-12-21"
     },
     "fred": {
       "ok": true,
@@ -33,57 +33,57 @@
   "macro": {
     "treasury10Y": {
       "value": 5.02,
-      "deltaBps": 4,
-      "obsDate": "2026-12-21",
-      "priorDate": "2026-12-18",
+      "deltaBps": 0,
+      "obsDate": "2026-12-22",
+      "priorDate": "2026-12-21",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury2Y": {
-      "value": 4.86,
-      "deltaBps": 5,
-      "obsDate": "2026-12-21",
+      "value": 4.85,
+      "deltaBps": -1,
+      "obsDate": "2026-12-22",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "spread10Y2Y": {
-      "value": 0.16,
-      "deltaBps": -1,
-      "obsDate": "2026-12-21",
+      "value": 0.17,
+      "deltaBps": 1,
+      "obsDate": "2026-12-22",
       "source": "US Treasury (10Y−2Y)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury3M": 4.45,
     "treasury30Y": 5.41,
     "realYield10Y": {
-      "value": 2.87,
-      "deltaBps": 3,
-      "obsDate": "2026-12-21",
+      "value": 2.86,
+      "deltaBps": -1,
+      "obsDate": "2026-12-22",
       "source": "US Treasury TIPS Real Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "breakeven10Y": {
-      "value": 2.15,
-      "obsDate": "2026-12-21"
+      "value": 2.16,
+      "obsDate": "2026-12-22"
     },
     "effr": {
-      "obsDate": "2026-12-18",
+      "obsDate": "2026-12-21",
       "ratePct": 4.14,
       "targetFromPct": 4,
       "targetToPct": 4.25,
-      "volumeB": 86,
+      "volumeB": 84,
       "source": "NY Fed Markets API",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "sofr": {
-      "obsDate": "2026-12-18",
-      "ratePct": 4.18,
-      "volumeB": 3266
+      "obsDate": "2026-12-21",
+      "ratePct": 4.17,
+      "volumeB": 3234
     },
     "fedTargetRange": {
       "lowPct": 4,
       "highPct": 4.25,
-      "obsDate": "2026-12-18",
+      "obsDate": "2026-12-21",
       "source": "NY Fed FOMC Target",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
@@ -128,16 +128,16 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "publicDebtT": {
-      "obsDate": "2026-12-18",
-      "totalDebtT": 40.86,
-      "deltaB": -0.7,
+      "obsDate": "2026-12-21",
+      "totalDebtT": 40.87,
+      "deltaB": 8.1,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
     },
     "tgaCashB": {
-      "obsDate": "2026-12-18",
+      "obsDate": "2026-12-21",
       "accountType": "Treasury General Account (TGA) Closing Balance",
-      "balanceB": 901.7,
-      "monthOpenB": 901.7,
+      "balanceB": 916.2,
+      "monthOpenB": 916.2,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
     },
     "fedBalanceSheetT": {
@@ -637,6 +637,13 @@
         },
         {
           "form": "4",
+          "filingDate": "2026-12-22",
+          "reportDate": "2026-12-18",
+          "accessionNumber": "0000731766-26-000304",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/xslF345X06/wk-form4_1797974450.xml"
+        },
+        {
+          "form": "4",
           "filingDate": "2026-12-17",
           "reportDate": "2026-12-15",
           "accessionNumber": "0000731766-26-000302",
@@ -648,13 +655,6 @@
           "reportDate": "2026-12-15",
           "accessionNumber": "0000731766-26-000301",
           "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000301/xslF345X06/wk-form4_1797543721.xml"
-        },
-        {
-          "form": "4",
-          "filingDate": "2026-12-17",
-          "reportDate": "2026-12-15",
-          "accessionNumber": "0000731766-26-000300",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000300/xslF345X06/wk-form4_1797543716.xml"
         }
       ],
       "quarterlyFacts": [
@@ -721,6 +721,20 @@
       "recentForm4": [
         {
           "ticker": "UNH",
+          "insider": "HEMSLEY STEPHEN J",
+          "role": "CEO, UHG",
+          "transactionCode": "G",
+          "shares": 23000,
+          "price": null,
+          "valueUsd": 0,
+          "is10b51": false,
+          "filingDate": "2026-12-22",
+          "transactionDate": "2026-12-18",
+          "accessionNumber": "0000731766-26-000304",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/xslF345X06/wk-form4_1797974450.xml"
+        },
+        {
+          "ticker": "UNH",
           "insider": "Gottlieb Scott",
           "role": "董事 (Director)",
           "transactionCode": "A",
@@ -732,20 +746,6 @@
           "transactionDate": "2026-12-15",
           "accessionNumber": "0000731766-26-000302",
           "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000302/xslF345X06/wk-form4_1797543726.xml"
-        },
-        {
-          "ticker": "UNH",
-          "insider": "MONTGOMERY RICE VALERIE MD",
-          "role": "董事 (Director)",
-          "transactionCode": "A",
-          "shares": 54,
-          "price": null,
-          "valueUsd": 0,
-          "is10b51": false,
-          "filingDate": "2026-12-17",
-          "transactionDate": "2026-12-15",
-          "accessionNumber": "0000731766-26-000301",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000301/xslF345X06/wk-form4_1797543721.xml"
         }
       ]
     },
