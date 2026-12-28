@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
-  "syncedAtUtc": "2026-12-24T23:03:22.131Z",
-  "syncedAtHkt": "2026-12-25 07:03 HKT",
+  "syncedAtUtc": "2026-12-28T23:02:16.012Z",
+  "syncedAtHkt": "2026-12-29 07:02 HKT",
   "sources": {
     "treasuryYieldCurve": {
       "ok": true,
-      "obsDate": "2026-12-24"
+      "obsDate": "2026-12-28"
     },
     "treasuryRealYield": {
       "ok": true,
-      "obsDate": "2026-12-24"
+      "obsDate": "2026-12-28"
     },
     "fiscalData": {
       "ok": true,
-      "obsDate": "2026-12-23"
+      "obsDate": "2026-12-24"
     },
     "nyFed": {
       "ok": true,
-      "obsDate": "2026-12-23"
+      "obsDate": "2026-12-24"
     },
     "fred": {
       "ok": true,
@@ -33,57 +33,57 @@
   "macro": {
     "treasury10Y": {
       "value": 5.04,
-      "deltaBps": 1,
-      "obsDate": "2026-12-24",
-      "priorDate": "2026-12-23",
+      "deltaBps": 0,
+      "obsDate": "2026-12-28",
+      "priorDate": "2026-12-24",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "treasury2Y": {
       "value": 4.85,
-      "deltaBps": -1,
-      "obsDate": "2026-12-24",
+      "deltaBps": 0,
+      "obsDate": "2026-12-28",
       "source": "US Treasury Par Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "spread10Y2Y": {
       "value": 0.19,
-      "deltaBps": 2,
-      "obsDate": "2026-12-24",
+      "deltaBps": 0,
+      "obsDate": "2026-12-28",
       "source": "US Treasury (10Y−2Y)",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
-    "treasury3M": 4.46,
-    "treasury30Y": 5.43,
+    "treasury3M": 4.5,
+    "treasury30Y": 5.44,
     "realYield10Y": {
       "value": 2.87,
-      "deltaBps": 1,
-      "obsDate": "2026-12-24",
+      "deltaBps": 0,
+      "obsDate": "2026-12-28",
       "source": "US Treasury TIPS Real Curve",
       "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     "breakeven10Y": {
       "value": 2.17,
-      "obsDate": "2026-12-24"
+      "obsDate": "2026-12-28"
     },
     "effr": {
-      "obsDate": "2026-12-23",
+      "obsDate": "2026-12-24",
       "ratePct": 4.14,
       "targetFromPct": 4,
       "targetToPct": 4.25,
-      "volumeB": 99,
+      "volumeB": 101,
       "source": "NY Fed Markets API",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "sofr": {
-      "obsDate": "2026-12-23",
-      "ratePct": 4.19,
-      "volumeB": 3241
+      "obsDate": "2026-12-24",
+      "ratePct": 4.22,
+      "volumeB": 3244
     },
     "fedTargetRange": {
       "lowPct": 4,
       "highPct": 4.25,
-      "obsDate": "2026-12-23",
+      "obsDate": "2026-12-24",
       "source": "NY Fed FOMC Target",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
@@ -128,28 +128,28 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE"
     },
     "publicDebtT": {
-      "obsDate": "2026-12-23",
-      "totalDebtT": 40.83,
-      "deltaB": -31.1,
+      "obsDate": "2026-12-24",
+      "totalDebtT": 40.87,
+      "deltaB": 33.4,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
     },
     "tgaCashB": {
-      "obsDate": "2026-12-23",
+      "obsDate": "2026-12-24",
       "accountType": "Treasury General Account (TGA) Closing Balance",
-      "balanceB": 872.5,
-      "monthOpenB": 872.5,
+      "balanceB": 877.3,
+      "monthOpenB": 877.3,
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/"
     },
     "fedBalanceSheetT": {
-      "valueT": 6.75,
-      "deltaB": 6.6,
-      "obsDate": "2026-12-16",
+      "valueT": 6.758,
+      "deltaB": 8.4,
+      "obsDate": "2026-12-23",
       "sourceUrl": "https://fred.stlouisfed.org/series/WALCL"
     },
     "usdBroadIndex": {
-      "value": 125.88,
-      "delta": 0.1,
-      "obsDate": "2026-12-18",
+      "value": 125.37,
+      "delta": -0.33,
+      "obsDate": "2026-12-24",
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     "avgTreasuryRates": [
@@ -211,24 +211,24 @@
         },
         {
           "form": "4",
+          "filingDate": "2026-12-28",
+          "reportDate": "2026-12-23",
+          "accessionNumber": "0001219888-26-000004",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml"
+        },
+        {
+          "form": "4",
+          "filingDate": "2026-12-28",
+          "reportDate": "2026-12-22",
+          "accessionNumber": "0001197649-26-000017",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml"
+        },
+        {
+          "form": "4",
           "filingDate": "2026-12-16",
           "reportDate": "2026-12-14",
           "accessionNumber": "0001696841-26-000022",
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
-        },
-        {
-          "form": "4",
-          "filingDate": "2026-12-11",
-          "reportDate": "2026-12-09",
-          "accessionNumber": "0001243821-26-000011",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml"
-        },
-        {
-          "form": "4",
-          "filingDate": "2026-12-11",
-          "reportDate": "2026-12-09",
-          "accessionNumber": "0001588670-26-000018",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml"
         }
       ],
       "quarterlyFacts": [
@@ -295,31 +295,31 @@
       "recentForm4": [
         {
           "ticker": "NVDA",
-          "insider": "Teter Timothy S.",
-          "role": "EVP, General Counsel and Sec",
-          "transactionCode": "S",
-          "shares": 30463,
-          "price": 128.53,
-          "valueUsd": 3915375,
-          "is10b51": true,
-          "filingDate": "2026-12-16",
-          "transactionDate": "2026-12-14",
-          "accessionNumber": "0001696841-26-000022",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml"
+          "insider": "HUDSON DAWN E",
+          "role": "董事 (Director)",
+          "transactionCode": "G",
+          "shares": 35000,
+          "price": null,
+          "valueUsd": 0,
+          "is10b51": false,
+          "filingDate": "2026-12-28",
+          "transactionDate": "2026-12-23",
+          "accessionNumber": "0001219888-26-000004",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml"
         },
         {
           "ticker": "NVDA",
-          "insider": "GAWEL SCOTT",
-          "role": "Principal Accounting Officer",
-          "transactionCode": "F",
-          "shares": 2933,
-          "price": 129.86,
-          "valueUsd": 380879,
+          "insider": "HUANG JEN HSUN",
+          "role": "President and CEO",
+          "transactionCode": "G",
+          "shares": 933000,
+          "price": null,
+          "valueUsd": 0,
           "is10b51": false,
-          "filingDate": "2026-12-11",
-          "transactionDate": "2026-12-09",
-          "accessionNumber": "0001243821-26-000011",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml"
+          "filingDate": "2026-12-28",
+          "transactionDate": "2026-12-22",
+          "accessionNumber": "0001197649-26-000017",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml"
         }
       ]
     },
@@ -495,6 +495,13 @@
         },
         {
           "form": "4",
+          "filingDate": "2026-12-28",
+          "reportDate": "2026-12-23",
+          "accessionNumber": "0000950142-26-003362",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000095014226003362/xslF345X06/es260870825_4-sanghi.xml"
+        },
+        {
+          "form": "4",
           "filingDate": "2026-12-18",
           "reportDate": "2026-12-17",
           "accessionNumber": "0001628280-26-080445",
@@ -506,13 +513,6 @@
           "reportDate": "2026-12-17",
           "accessionNumber": "0001628280-26-080444",
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080444/xslF345X06/wk-form4_1797629443.xml"
-        },
-        {
-          "form": "4",
-          "filingDate": "2026-12-18",
-          "reportDate": "2026-12-17",
-          "accessionNumber": "0001628280-26-080443",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080443/xslF345X06/wk-form4_1797629438.xml"
         }
       ],
       "quarterlyFacts": [
@@ -579,6 +579,20 @@
       "recentForm4": [
         {
           "ticker": "VRT",
+          "insider": "Sanghi Anand",
+          "role": "Pres. Americas",
+          "transactionCode": "S",
+          "shares": 107591,
+          "price": 182.69,
+          "valueUsd": 19656162,
+          "is10b51": true,
+          "filingDate": "2026-12-28",
+          "transactionDate": "2026-12-23",
+          "accessionNumber": "0000950142-26-003362",
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000095014226003362/xslF345X06/es260870825_4-sanghi.xml"
+        },
+        {
+          "ticker": "VRT",
           "insider": "Shen Wei",
           "role": "President, Greater China",
           "transactionCode": "A",
@@ -590,20 +604,6 @@
           "transactionDate": "2026-12-17",
           "accessionNumber": "0001628280-26-080445",
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080445/xslF345X06/wk-form4_1797629451.xml"
-        },
-        {
-          "ticker": "VRT",
-          "insider": "Armul Scott",
-          "role": "Chief Product and Tech Officer",
-          "transactionCode": "A",
-          "shares": 13,
-          "price": null,
-          "valueUsd": 0,
-          "is10b51": false,
-          "filingDate": "2026-12-18",
-          "transactionDate": "2026-12-17",
-          "accessionNumber": "0001628280-26-080444",
-          "secUrl": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026080444/xslF345X06/wk-form4_1797629443.xml"
         }
       ]
     },
